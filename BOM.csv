@@ -2,12 +2,10 @@ Part,Type,Quantity,Unit price (INR),Line total (INR),Link,Vendor,Funding,Notes
 STM32F411CEU6 STM32,Part,1,398.00,398.00,https://quartzcomponents.com/products/stm32f411ceu6-minimum-system-board-microcomputer-stm32-arm-core-board,quartz components,Grant,
 mpu6050,Part,1,127.00,127.00,https://quartzcomponents.com/products/mpu6050-gyroscope-accelerometer-sensor,quartz componenets,Already own,
 MS5611,Part,1,799.00,799.00,https://www.amazon.in/REES52-MS5611-Atmospheric-Pressure-Communication/dp/B07KCNHZHJ,amazon,Already own,
-MG90,Part,3,142.00,426.00,https://quartzcomponents.com/collections/all/products/tower-pro-mg90s-servo-motor-with-metal-gear,quartz components,Grant,
+MG90,Part,3,142.00,426.00,https://quartzcomponents.com/collections/all/products/tower-pro-mg90s-servo-motor-with-metal-gear,quartz components,Already own,
 PCB,Part,1,2921.42,2921.42,https://cart.jlcpcb.com/smt-order/?pcbFileNo=dd3eda48a1cb4bf5af7d120f541f5ed3,,Grant,
 shipping estimate,Shipping,1,1500.00,1500.00,,,Grant,
 tax,Tax or fee,1,2000.00,2000.00,,,Grant,
-nRF24L01 + PA + LNA,Part,1,169.00,169.00,https://robu.in/product/2-4ghz-nrf24l01palna-sma-antenna-wireless-transceiver-communication-module-1km/,robu,Grant,It is not shown in cart ss as i recently added as i forgot. There are 2 cuz one is or ground station
-3.3V Adapter Board for NRF24L01 Wireless Module,Part,1,32.00,32.00,https://quartzcomponents.com/products/3-3v-adapter-board-for-nrf24l01-wireless-module,quartz comp,Grant,It is not shown in cart ss as i recently added as i forgot
 PCBA,Part,1,2557.00,2557.00,https://cart.jlcpcb.com/shopcart/cart,,Grant,
-Total,,,,10929.42,,,,
-Grant total,,,,10003.42,,,,
+Total,,,,10728.42,,,,
+Grant total,,,,9376.42,,,,
