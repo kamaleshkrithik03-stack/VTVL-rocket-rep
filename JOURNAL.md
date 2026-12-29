@@ -1,9 +1,9 @@
 ---
 title: "My avionics bay for a vtvl rocket"
 github: "https://github.com/kamaleshkrithik03-stack/VTVL-rocket-rep"
-description: "This flight controller and sytem is made for my VTVL rocket(vertical takeoff vertical landing) which operates without an actual rocket engine!!"
+description: "This flight controller and sytem is made for my Electric VTVL rocket(vertical takeoff vertical landing) which operates without an actual rocket engine!!  This project has beeen my lives dream and work and tbh ive been working on this since i was a kid in 6th grade but never to this edication. ALll these yrs ive never made a pcb and only relied on perfboards and planned on using them as i thought pcb is very expensive and difficult when i attempted kicad once. NOw this is my first pcb so pls excuse my horrible work on traces and im proud of it tho. "
 created_at: "2026-10-21"
-total_time: "35h"
+total_time: "35h 6m"
 ---
 
 # October 24, 2026: I started with power diversion
@@ -153,3 +153,11 @@ I forgot to add a launch trigger ofc so now i added a launch trigger such that i
 Timelapse: https://lapse.hackclub.com/timelapse/QUfAHy5gDkzW
 
 **Total time spent: 7h**
+
+# December 29, 2026: Ok i might delete the CAD altogether
+
+I've decided to make this a flight controller only build as im moving the rest to throttle!
+
+Timelapse: https://lapse.hackclub.com/timelapse/21PnN1qABgWF
+
+**Total time spent: 6m**
